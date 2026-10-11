@@ -7,18 +7,27 @@
 
 Computer Science undergraduate from New Delhi passionate about building **scalable backend systems, developer tooling, and cloud-native applications**.
 
-**LiFT’25 Scholar** by the Linux Foundation for contributions to the open-source ecosystem.
+**LiFT'25 Scholar** by the Linux Foundation for contributions to the open-source ecosystem.
 
-Active in cloud-native communities - Volunteer at **CNCG New Delhi** and **Organizing Team Member for Kubernetes Community Days (KCD) Delhi 2026**, contributing to large-scale community events through on-ground operations, [website collaboration](https://github.com/satyampsoni/kcd-delhi-website/pulls?q=is%3Apr+author%3Ayaten2302), and social media outreach.
+Active in cloud-native communities - Organizer at **CNCG New Delhi** and **Organizing Team Member for Kubernetes Community Days (KCD) Delhi 2026**, contributing to large-scale community events through on-ground operations, [website collaboration](https://github.com/satyampsoni/kcd-delhi-website/pulls?q=is%3Apr+author%3Ayaten2302), and social media outreach.
 
 ---
 
 # Professional Experience
 
+### **Aftershoot** - Platform Engineering Intern
+📅 Apr 2026 – Present
+
+- Extended the B2B platform by adding editing-on-cloud and workflow-on-cloud capabilities, enabling multi-backend pipelines (editing + retouching) in a single client request.
+- Set up the staging environment on AWS using Terraform and Packer; refactored the codebase for maintainability and added custom telemetry for improved system visibility.
+- Contributed agent skills to guide AI-generated code on telemetry standards and coding practices across the codebase.
+
+---
+
 ### **OpenTelemetry** - Contributing Member & Code Owner
 📅 Oct 2025 – Present
 
-- Contributor to OpenTelemetry and code owner of the AWSCloudWatchLogsExporter, reviewing PRs and maintaining exporter stability.
+- Contributor to OpenTelemetry and code owner of the [AWSCloudWatchLogsExporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/awscloudwatchlogsexporter#aws-cloudwatch-logs-exporter), reviewing PRs and maintaining exporter stability.
 - Fixed critical exporter issues affecting cross-account AWS deployments, unblocking enterprise users and improving compatibility across cloud environments.
 - Regularly participate in maintainer discussions, design reviews, and issue triage, contributing to the evolution of OpenTelemetry standards and best practices.
 
@@ -52,7 +61,7 @@ Features compressed backups, structured logging, and **pluggable storage backend
 # Notable Open Source Contributions
 
 ### [**OpenTelemetry**](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/42541)
-- Fixed a bug removing `role_arn` support in the **awscloudwatchlogs exporter**, restoring IAM role-based authentication and **unblocking IBM Software Group’s production observability pipeline**.
+- Fixed a bug removing `role_arn` support in the **awscloudwatchlogs exporter**, restoring IAM role-based authentication and **unblocking IBM Software Group's production observability pipeline**.
 
 ### [**Supabase CLI**](https://github.com/supabase/cli/pull/2996)
 - Added a CLI flag to retrieve the **Postgres database URL via `branches get`**, enabling automated branch preview setup and reducing manual environment configuration in CI/CD pipelines.
@@ -74,7 +83,7 @@ Features compressed backups, structured logging, and **pluggable storage backend
 
 ---
 
-# Let’s Connect
+# Let's Connect
 
 - **LinkedIn:** https://linkedin.com/in/yaten2302  
 - **GitHub:** https://github.com/yaten2302  

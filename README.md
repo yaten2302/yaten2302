@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Yaten Dhingra 👋</h1>
 <p align="center">
-  Golang & Web Developer | Open Source | CNCF | OpenTelemetry Member | LiFT'25 Scholar
+  Platform Engineering Intern @ Aftershoot | Go | OpenTelemetry Code Owner | CNCF | LiFT'25 Scholar
 </p>
 
 ---
 
-Computer Science undergraduate from New Delhi passionate about building **scalable backend systems, developer tooling, and cloud-native applications**.
+Computer Science undergraduate from New Delhi passionate about building **scalable backend systems, cloud infrastructure, and developer tooling**.
 
 **LiFT'25 Scholar** by the Linux Foundation for contributions to the open-source ecosystem.
 
@@ -18,27 +18,28 @@ Active in cloud-native communities - Organizer at **CNCG New Delhi** and **Organ
 ### **Aftershoot** - Platform Engineering Intern
 📅 Apr 2026 – Present
 
-- Extended the B2B platform by adding editing-on-cloud and workflow-on-cloud capabilities, enabling multi-backend pipelines (editing + retouching) in a single client request.
-- Set up the staging environment on AWS using Terraform and Packer; refactored the codebase for maintainability and added custom telemetry for improved system visibility.
-- Contributed agent skills to guide AI-generated code on telemetry standards and coding practices across the codebase.
+- Cut VM boot time by ~80% (from ~4 min to 40–50 s) for instances running heavy ML models and backend services.
+- Built worker-producer infrastructure for async processing of B2B APIs, and integrated editing-on-cloud and workflow-on-cloud capabilities (multi-backend pipelines in a single request).
+- Set up the B2B staging environment on AWS using Terraform and Packer through IaC.
+- Refactored the codebase for readability and maintainability, fixed telemetry issues across platform services, and contributed agent skills to guide AI-generated code on telemetry and coding standards.
+
+**Stack:** Go, Docker, AWS, GCP, Terraform, Packer, OpenTelemetry
 
 ---
 
 ### **OpenTelemetry** - Contributing Member & Code Owner
 📅 Oct 2025 – Present
 
-- Contributor to OpenTelemetry and code owner of the [AWSCloudWatchLogsExporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/awscloudwatchlogsexporter#aws-cloudwatch-logs-exporter), reviewing PRs and maintaining exporter stability.
-- Fixed critical exporter issues affecting cross-account AWS deployments, unblocking enterprise users and improving compatibility across cloud environments.
-- Regularly participate in maintainer discussions, design reviews, and issue triage, contributing to the evolution of OpenTelemetry standards and best practices.
+- Code owner of the [AWSCloudWatchLogsExporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/awscloudwatchlogsexporter#aws-cloudwatch-logs-exporter), reviewing PRs, maintaining exporter stability, and ensuring code quality.
+- Fixed a critical [bug](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/42541) that removed `role_arn` support, restoring IAM role-based authentication for cross-account log ingestion and unblocking IBM Software Group's production observability pipeline.
 
 ---
 
 ### **ERP Manthan (VSET)** - Software Engineering Intern
 📅 Jun 2025 – Jul 2025
 
-- Worked with the ERP Manthan team, a centralized web portal for colleges to manage student records, attendance, faculty data, assignments, and academic operations at a single place.
-- Designed and implemented a student registration module to handle structured storage and retrieval of student data across current and past batches.
-- Collaborated with the ERP team to ensure data validation, clean backend workflows, and maintainable business logic.
+- Contributed to ERP Manthan, a centralized college portal for student records, attendance, and academic workflows.
+- Designed and implemented a student registration module using React and TypeScript, enabling structured data collection, validation, and management across academic batches.
 
 ---
 
@@ -60,14 +61,15 @@ Features compressed backups, structured logging, and **pluggable storage backend
 
 # Notable Open Source Contributions
 
-### [**OpenTelemetry**](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/42541)
-- Fixed a bug removing `role_arn` support in the **awscloudwatchlogs exporter**, restoring IAM role-based authentication and **unblocking IBM Software Group's production observability pipeline**.
+### [**Keploy**](https://github.com/keploy/keploy/pull/2362) | *Go, C#/.NET, Code Coverage*
+- Added code coverage reporting for [**C# applications**](https://github.com/keploy/keploy/pull/2362) in Keploy using the Cobertura format, matching the existing Java, Python, JavaScript, and Go support.
 
-### [**Supabase CLI**](https://github.com/supabase/cli/pull/2996)
-- Added a CLI flag to retrieve the **Postgres database URL via `branches get`**, enabling automated branch preview setup and reducing manual environment configuration in CI/CD pipelines.
+### [**Supabase**](https://github.com/supabase/cli/pull/2996) | *Go, PostgreSQL*
+- Enhanced Supabase CLI's [`branches get`](https://github.com/supabase/cli/pull/2996) command to retrieve **PostgreSQL connection URLs**, enabling automated branch preview deployments and eliminating manual database configuration in CI/CD workflows.
 
-### [**Taipy**](https://github.com/Avaiga/taipy/pull/1303)
-- Built a **metrics visualization component** supporting linear, circular, and raw modes with flexible APIs and **90%+ unit test coverage**, and contributed documentation and demos.
+### [**Taipy**](https://github.com/Avaiga/taipy/pull/1303) | *ReactJS, TypeScript, Python*
+- Designed and implemented a new [**visual component**](https://github.com/Avaiga/taipy/pull/1303) for Taipy, a Python-based data and AI web application framework, supporting linear and circular modes.
+- Added flexible APIs, ensured **90%+ unit test coverage**, and updated demos and documentation for production release readiness.
 
 ---
 
@@ -77,6 +79,9 @@ Features compressed backups, structured logging, and **pluggable storage backend
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-ReactJS-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
